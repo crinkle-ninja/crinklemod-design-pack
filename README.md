@@ -67,6 +67,10 @@ This repository has a few folders, but the important one is `src/`. Under here y
     - **Example:** `assets/crinklemod/textures/item/diaper_example.png`
     - *What it does:* This icon represents the base item when not worn, as in held-in-hand or on the ground.
     - **Resource ID:** `crinklemod:item/diaper_example`
+6. **Resource & Data:** Pack metadata
+    - **Example:** `pack.mcmeta`
+    - *What it does:* The [pack.mcmeta](https://minecraft.wiki/w/Pack.mcmeta) file defines the pack data for Minecraft.
+    - **Note:** This MUST be in the *root* of your pack file.
 
 The recipe being optional also makes the data pack optional.
 
@@ -175,3 +179,9 @@ An icon must be 16x16 pixels with transparency.
     - `item`: The item ID of a specific item match.
 - `category`: The recipe book category, usually `equipment`.
 - `group`: The recipe group, usually `designs`.
+
+# Creating the packs
+To create the packs, we must zip up the data and resource pack folders. The `pack.mcmeta` file *must* be in the *root* of the zip file alongside the `assets` folder for a resource pack, or `data` folder for a data pack. **Do not zip up the parent directory as it'll create a subfolder in your zip!** Always zip up the specified `assets` or `data` folder and `pack.mcmeta` together.
+
+# TODOs
+This is a work in progress, with more content planned. Stay tuned...
