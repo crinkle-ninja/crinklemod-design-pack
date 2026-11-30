@@ -51,18 +51,22 @@ This repository has a few folders, but the important one is `src/`. Under here y
     - *What it does:* Defines the recipe needed to transform the base item into the design.
     - **This is optional** You can use the CrinkleMod config menu to choose a custom design as well.
     - **Multiplayer:** Your recipe will only show if the _server_ has the data pack installed.
+    - **Recipe ID**: `crinklemod:diaper_example` (for use with `/recipe` command)
 2. **Resource:** Design definition
     - **Example:** `assets/crinklemod/designs/diaper_example.json`
     - *What it does:* Defines the design and provides locations for the various assets.
+    - **Resource ID**: `crinklemod:designs/diaper_example`
 3. **Resource:** Item model definition
     - **Example:** `assets/crinklemod/models/design/diaper_example.json`
     - *What it does:* Provides Minecraft a way to render the design as an item, as in, not worn on the body. It should point to the design's item icon texture.
 4. **Resource:** Armor model texture
     - **Example:** `assets/crinklemod/textures/atlas/armor/diaper_example.png`
     - *What it does:* It's the heart of the design, the texture on the worn item.
+    - **Resource ID:** `crinklemod:armor/diaper_example`
 5. **Resource:** Item icon
     - **Example:** `assets/crinklemod/textures/item/diaper_example.png`
     - *What it does:* This icon represents the base item when not worn, as in held-in-hand or on the ground.
+    - **Resource ID:** `crinklemod:item/diaper_example`
 
 The recipe being optional also makes the data pack optional.
 
