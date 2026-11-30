@@ -1,0 +1,11 @@
+{
+  "type": "crinklemod:design_serializer",
+  "design": "crinklemod:designs/diaper_example",
+  "base_item": "crinklemod:diaper",
+  "ingredients": [
+    {"tag": "forge:dyes/yellow"},
+    {"item":  "minecraft:stick"}
+  ],
+  "category": "equipment",
+  "group": "designs"
+}

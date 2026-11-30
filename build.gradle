@@ -1,0 +1,41 @@
+plugins {
+    id 'base'
+}
+
+def packVersion = "${pack_version}-mc${minecraft_version}"
+
+// Shared settings for both zips
+tasks.withType(Zip).configureEach {
+    group = 'build'
+    destinationDirectory = layout.buildDirectory.dir('packs')
+    archiveVersion = packVersion
+    reproducibleFileOrder = true
+    preserveFileTimestamps = false
+}
+
+tasks.register('zipDatapack', Zip) {
+    description = 'Builds the datapack zip.'
+    archiveBaseName = "${pack_name}-datapack"
+    from('src/datapack') {
+        include 'pack.mcmeta', 'pack.png', 'data/**'
+    }
+}
+
+tasks.register('zipResourcepack', Zip) {
+    description = 'Builds the resource pack zip.'
+    archiveBaseName = "${pack_name}-resourcepack"
+    from('src/resourcepack') {
+        include 'pack.mcmeta', 'pack.png', 'assets/**'
+    }
+}
+
+tasks.register('buildPacks') {
+    group = 'build'
+    description = 'Builds both pack zips.'
+    dependsOn 'zipDatapack', 'zipResourcepack'
+}
+
+// Make a plain `gradle build` produce the packs too
+tasks.named('assemble') {
+    dependsOn 'buildPacks'
+}

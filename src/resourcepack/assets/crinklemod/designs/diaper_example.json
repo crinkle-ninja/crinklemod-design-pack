@@ -1,0 +1,31 @@
+{
+  "display_name": "Example Diaper",
+  "armor_texture": "crinklemod:armor/diaper_example",
+  "item_texture": "crinklemod:item/diaper_example",
+  "base_item": "crinklemod:diaper",
+  "stats": {
+    "max_liquids": 5,
+    "max_solids": 3
+  },
+  "texture_overlays": {
+    "wet": {
+      "parts": [
+        "FRONT",
+        "FRONT_BOTTOM",
+        "BOTTOM"
+      ],
+      "fade_colors": [
+        "#000000"
+      ]
+    },
+    "mess": {
+      "parts": [
+        "BACK",
+        "BACK_BOTTOM"
+      ],
+      "fade_colors": [
+        "#000000"
+      ]
+    }
+  }
+}
